@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Nazar Tsyhynka
 
-<!--
-**nazar-oss/nazar-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full Stack Developer from Sambir, Ukraine.
+I build web apps with JavaScript, Node.js, React, PostgreSQL, and local LLMs (Ollama, RAG, AI agents).
 
-Here are some ideas to get you started:
+- Now: looking for a junior or trainee developer position
+- Learning: full-stack architecture & AI integration
+- Portfolio: https://nazar-oss.github.io
+- Email: nazar@sfpc.ukr.education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+- [CourseHub (`course-catalog2`)](https://github.com/nazar-oss/course-catalog2) — Course and club catalog with local LLM announcements, RAG search (`pgvector`), and a tool-calling AI agent.
